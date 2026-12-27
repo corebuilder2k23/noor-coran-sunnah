@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f7a4d" />
+  <title>Noor — Coran & Sunnah</title>
+  <meta name="description" content="Noor : lisez le Coran et la Sunnah authentique. Application compatible Pi Network." />
+  <meta property="og:title" content="Noor — Coran & Sunnah" />
+  <meta property="og:description" content="Lisez le Coran et la Sunnah authentique. Compatible Pi Network." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/icon-512.png" />
+
+  <!-- Pi Network SDK -->
+  <script src="https://sdk.minepi.com/pi-sdk.js"></script>
+
+  <!-- Police arabe -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand" id="brandBtn" role="button" tabindex="0" aria-label="Accueil Noor">
+      <span class="brand-mark" aria-hidden="true">☀</span>
+      <span class="brand-name">Noor</span>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <button class="nav-link active" data-view="home">Accueil</button>
+      <button class="nav-link" data-view="quran">Coran</button>
+      <button class="nav-link" data-view="sunnah">Sunnah</button>
+      <button class="nav-link" data-view="about">À propos</button>
+    </nav>
+
+    <div class="header-actions">
+      <button id="langToggle" class="pill-btn" title="Changer de langue" aria-label="Changer de langue">العربية</button>
+      <button id="themeToggle" class="icon-btn" title="Mode sombre" aria-label="Mode sombre">🌙</button>
+      <button id="piLogin" class="pill-btn pi">Se connecter (Pi)</button>
+    </div>
+  </header>
+
+  <main id="app" class="app-main" aria-live="polite"></main>
+
+  <noscript>
+    <div style="text-align:center;padding:40px;color:#4d665b">
+      Cette application nécessite JavaScript. Activez-le pour lire le Coran et la Sunnah.
+    </div>
+  </noscript>
+
+  <footer class="app-footer">
+    <p>Noor — Coran &amp; Sunnah · Compatible Pi Network</p>
+    <button id="donateBtn" class="link-btn">Soutenir le projet en π</button>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/pi.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/quran.js"></script>
+  <script src="data/hadiths.js"></script>
+  <script src="js/sunnah.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
